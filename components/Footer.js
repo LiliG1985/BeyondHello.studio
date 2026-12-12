@@ -80,6 +80,7 @@ export default function Footer() {
           <Link href="/pricing" className="hover:text-paper">Services</Link>
           <Link href="/about" className="hover:text-paper">About</Link>
           <Link href="/contact" className="hover:text-paper">Contact</Link>
+          <Link href="/privacy" className="hover:text-paper">Privacy</Link>
           <span>© {new Date().getFullYear()} Beyond Hello</span>
         </div>
       </div>
