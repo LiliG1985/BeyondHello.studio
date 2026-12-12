@@ -86,17 +86,13 @@ export default function BookingForm({ initialPackage }) {
         >
           {BOOKING_OPTIONS.map((p) => (
             <option key={p.id} value={p.id}>
-              {p.name} ·{" "}
-              {p.aedFrom
-                ? `from AED ${p.aedFrom.toLocaleString()}`
-                : p.aed
-                ? `AED ${p.aed.toLocaleString()}`
-                : "Free"}
+              {p.name}
+              {p.id === FREE_CALL.id ? " Â· Free" : ""}
             </option>
           ))}
         </select>
         <p className="mt-2 text-xs text-muted">
-          {pkg?.bestFor} · Turnaround: {pkg?.timeline}
+          {pkg?.bestFor} Â· Turnaround: {pkg?.timeline}
         </p>
       </div>
 
@@ -176,10 +172,10 @@ export default function BookingForm({ initialPackage }) {
 
       <button type="submit" disabled={status === "loading"} className="btn-primary disabled:opacity-60">
         {status === "loading"
-          ? "Sending your request…"
+          ? "Sending your requestâ€¦"
           : isFree
-          ? "Book your free call →"
-          : "Request your scope call →"}
+          ? "Book your free call â†’"
+          : "Request your scope call â†’"}
       </button>
       <p className="text-xs text-muted">
         {isFree
