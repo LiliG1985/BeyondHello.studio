@@ -14,7 +14,7 @@ export default function MaintenanceCard({ plan }) {
       <ul className="flex flex-1 flex-col gap-2 text-sm text-paper/90">
         {plan.features.map((f) => (
           <li key={f} className="flex gap-2">
-            <span className="text-blue">âœ“</span>
+            <span className="text-blue">✓</span>
             <span>{f}</span>
           </li>
         ))}

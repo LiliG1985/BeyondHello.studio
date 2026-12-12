@@ -12,13 +12,13 @@ export default function PricingCard({ pkg }) {
       }`}
     >
       <span className={`text-[11px] font-semibold uppercase tracking-[0.2em] ${pkg.featured ? "text-pink" : "text-muted"}`}>
-        {pkg.name}{pkg.featured ? " Â· Most booked" : ""}
+        {pkg.name}{pkg.featured ? " · Most booked" : ""}
       </span>
       <p className="text-sm text-muted">{pkg.tagline}</p>
       <ul className="flex flex-1 flex-col gap-2 text-sm text-paper/90">
         {pkg.features.map((f) => (
           <li key={f} className="flex gap-2">
-            <span className={pkg.featured ? "text-pink" : "text-blue"}>âœ“</span>
+            <span className={pkg.featured ? "text-pink" : "text-blue"}>✓</span>
             <span>{f}</span>
           </li>
         ))}

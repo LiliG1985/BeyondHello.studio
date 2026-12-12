@@ -101,9 +101,9 @@ export default function HomePage() {
             boxes just added extra scroll before "Where we work," so mobile
             skips straight there instead. Still shown on tablet/desktop. */}
         <div className="relative mt-16 hidden gap-3 border-t border-line pt-7 text-[11px] font-semibold uppercase tracking-[0.2em] text-muted sm:grid sm:grid-cols-2">
-          <div className="rounded-lg border border-line bg-card px-4 py-3">Dubai, UAE Â· Worldwide clients</div>
+          <div className="rounded-lg border border-line bg-card px-4 py-3">Dubai, UAE · Worldwide clients</div>
           <div className="rounded-lg border border-line bg-card px-4 py-3 sm:text-right">
-            Clear pricing Â· Clear process Â· Real results
+            Clear pricing · Clear process · Real results
           </div>
         </div>
       </section>
@@ -123,7 +123,7 @@ export default function HomePage() {
         >
           <div>
             <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-muted">
-              ðŸ‡¦ðŸ‡ª Dubai, UAE
+              🇦🇪 Dubai, UAE
             </span>
             <p className="mt-2 text-sm text-muted">
               Enquire for pricing, local time zone, WhatsApp on hand. We take on clients
@@ -131,7 +131,7 @@ export default function HomePage() {
             </p>
           </div>
           <span className="text-xl text-paper/60 transition-transform group-hover:translate-x-1">
-            â†’
+            →
           </span>
         </Link>
       </section>
@@ -167,7 +167,7 @@ export default function HomePage() {
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-ink/70 to-transparent sm:h-36" />
           <div className="absolute bottom-5 left-5 sm:bottom-8 sm:left-10">
             <Link href="/pricing" className="btn-primary">
-              See booking packages â†’
+              See booking packages →
             </Link>
           </div>
         </div>

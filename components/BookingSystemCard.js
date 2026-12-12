@@ -19,7 +19,7 @@ export default function BookingSystemCard({ pkg, enquire = false }) {
         }`}
       >
         {pkg.name}
-        {pkg.featured ? ` Â· ${pkg.featuredLabel}` : ""}
+        {pkg.featured ? ` · ${pkg.featuredLabel}` : ""}
       </span>
       {!enquire && (
         <div className="flex flex-wrap items-baseline gap-2 font-body text-3xl font-bold">
@@ -34,7 +34,7 @@ export default function BookingSystemCard({ pkg, enquire = false }) {
           <ul className="flex flex-col gap-2 text-sm text-paper/90">
             {pkg.features.map((f) => (
               <li key={f} className="flex gap-2">
-                <span className={pkg.featured ? "text-pink" : "text-blue"}>âœ“</span>
+                <span className={pkg.featured ? "text-pink" : "text-blue"}>✓</span>
                 <span>{f}</span>
               </li>
             ))}

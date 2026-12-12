@@ -17,13 +17,13 @@ export const metadata = {
     type: "website",
     url: "/personal-pages",
     siteName: "Beyond Hello",
-    title: `${TITLE} Â· Beyond Hello`,
+    title: `${TITLE} · Beyond Hello`,
     description: DESCRIPTION,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${TITLE} Â· Beyond Hello`,
+    title: `${TITLE} · Beyond Hello`,
     description: DESCRIPTION,
   },
 };
@@ -60,7 +60,7 @@ export default function PersonalPagesPage() {
         rel="noreferrer"
         className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-paper/80 transition-colors hover:text-pink"
       >
-        Questions about a tier? Message us on WhatsApp â†’
+        Questions about a tier? Message us on WhatsApp →
       </a>
 
       <section className="mt-20 border-t border-line pt-16">
@@ -73,35 +73,35 @@ export default function PersonalPagesPage() {
         </p>
         <ul className="mt-6 grid gap-x-8 gap-y-3 text-sm text-paper/90 sm:grid-cols-2">
           <li className="flex gap-2">
-            <span className="text-pink">âœ“</span>
+            <span className="text-pink">✓</span>
             <span>Bio and professional highlights</span>
           </li>
           <li className="flex gap-2">
-            <span className="text-pink">âœ“</span>
+            <span className="text-pink">✓</span>
             <span>Photo gallery</span>
           </li>
           <li className="flex gap-2">
-            <span className="text-pink">âœ“</span>
+            <span className="text-pink">✓</span>
             <span>YouTube and video embeds</span>
           </li>
           <li className="flex gap-2">
-            <span className="text-pink">âœ“</span>
+            <span className="text-pink">✓</span>
             <span>WhatsApp and email click-to-contact</span>
           </li>
           <li className="flex gap-2">
-            <span className="text-pink">âœ“</span>
+            <span className="text-pink">✓</span>
             <span>Links out to socials, press, other sites or ventures</span>
           </li>
           <li className="flex gap-2">
-            <span className="text-pink">âœ“</span>
+            <span className="text-pink">✓</span>
             <span>Multiple businesses or roles, presented as one professional story</span>
           </li>
           <li className="flex gap-2">
-            <span className="text-pink">âœ“</span>
+            <span className="text-pink">✓</span>
             <span>Contact form (Tier 2+)</span>
           </li>
           <li className="flex gap-2">
-            <span className="text-pink">âœ“</span>
+            <span className="text-pink">✓</span>
             <span>Live booking and calendar (Tier 3)</span>
           </li>
         </ul>
@@ -114,7 +114,7 @@ export default function PersonalPagesPage() {
           payment or obligation.
         </p>
         <Link href="/book?package=free-call" className="btn-primary mt-6">
-          Book a consultation â†’
+          Book a consultation →
         </Link>
       </section>
     </main>

@@ -15,7 +15,7 @@ const manrope = Manrope({
 
 const SITE_URL = "https://beyondhello.studio";
 const SITE_NAME = "Beyond Hello";
-const SITE_TITLE = "Beyond Hello Â· Websites built for what's next";
+const SITE_TITLE = "Beyond Hello · Websites built for what's next";
 const SITE_DESCRIPTION =
   "Custom-built, launch-ready websites for founders and brands who want their first hello to land. Dubai-based, clients worldwide. Enquire for pricing.";
 
@@ -23,7 +23,7 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: SITE_TITLE,
-    template: "%s Â· Beyond Hello",
+    template: "%s · Beyond Hello",
   },
   description: SITE_DESCRIPTION,
   keywords: [
@@ -81,7 +81,6 @@ const ORGANIZATION_JSON_LD = {
     addressCountry: "AE",
   },
   areaServed: "Worldwide",
-  priceRange: "AED 2,600 - AED 13,000+",
 };
 
 export default function RootLayout({ children }) {

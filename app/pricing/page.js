@@ -25,13 +25,13 @@ export const metadata = {
     type: "website",
     url: "/pricing",
     siteName: "Beyond Hello",
-    title: `${PRICING_TITLE} Â· Beyond Hello`,
+    title: `${PRICING_TITLE} · Beyond Hello`,
     description: PRICING_DESCRIPTION,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PRICING_TITLE} Â· Beyond Hello`,
+    title: `${PRICING_TITLE} · Beyond Hello`,
     description: PRICING_DESCRIPTION,
   },
 };
@@ -121,7 +121,7 @@ export default function PricingPage() {
         rel="noreferrer"
         className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-paper/80 transition-colors hover:text-pink"
       >
-        Questions about a package? Message us on WhatsApp â†’
+        Questions about a package? Message us on WhatsApp →
       </a>
 
       <section className="relative mt-20 overflow-hidden rounded-xl border border-line p-10">
@@ -143,7 +143,7 @@ export default function PricingPage() {
             calendar.
           </p>
           <Link href="/personal-pages" className="btn-secondary mt-6 w-fit text-sm">
-            See Personal Pages â†’
+            See Personal Pages →
           </Link>
         </div>
       </section>
@@ -167,7 +167,7 @@ export default function PricingPage() {
           account, and you own everything.
         </p>
         <Link href="/book?package=free-call" className="btn-primary mt-8">
-          Book a consultation â†’
+          Book a consultation →
         </Link>
       </section>
 
@@ -219,7 +219,7 @@ export default function PricingPage() {
           ))}
         </div>
         <Link href="/book?package=free-call" className="btn-primary mt-8">
-          Book a consultation â†’
+          Book a consultation →
         </Link>
       </section>
 
@@ -245,23 +245,23 @@ export default function PricingPage() {
           </p>
           <ul className="mt-5 flex flex-col gap-2 text-sm text-paper/90">
             <li className="flex gap-2">
-              <span className="text-pink">âœ“</span>
+              <span className="text-pink">✓</span>
               <span>Step and repeat walls</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-pink">âœ“</span>
+              <span className="text-pink">✓</span>
               <span>Feather flags and banners</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-pink">âœ“</span>
+              <span className="text-pink">✓</span>
               <span>Branded giveaways and favours</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-pink">âœ“</span>
+              <span className="text-pink">✓</span>
               <span>Event cushions and soft furnishings</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-pink">âœ“</span>
+              <span className="text-pink">✓</span>
               <span>Custom fabrications: entrances, backdrops and stage sets</span>
             </li>
           </ul>
@@ -269,7 +269,7 @@ export default function PricingPage() {
             Price on request, scoped to your event.
           </p>
           <Link href="/book?package=free-call" className="btn-primary mt-6">
-            Book a consultation â†’
+            Book a consultation →
           </Link>
         </div>
       </section>
@@ -286,7 +286,7 @@ export default function PricingPage() {
             ))}
           </div>
           <Link href="/book" className="btn-primary mt-10">
-            Book your build â†’
+            Book your build →
           </Link>
         </div>
 
