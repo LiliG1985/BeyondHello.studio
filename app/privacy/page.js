@@ -90,7 +90,7 @@ const SECTIONS = [
   {
     heading: "How long we keep it",
     body: [
-      "We keep enquiries that don't turn into a project for up to 12 months, then delete them. For clients, we keep project and billing records for as long as we work together and then for up to 5 years afterwards, as required for tax and accounting in the UAE.",
+      "We keep enquiries that don't turn into a project for up to 12 months, then delete them. For clients, we keep project and billing records for as long as we work together and then for 7 years afterwards, as required for tax records under UAE law.",
     ],
   },
   {
