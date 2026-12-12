@@ -9,7 +9,7 @@ import Link from "next/link";
 
 const PRICING_TITLE = "Pricing";
 const PRICING_DESCRIPTION =
-  "Website packages from AED 2,600, booking & client systems, brand packs and ongoing care plans. Book a free call and pay a deposit once your project is scoped.";
+  "Website packages, booking & client systems, brand packs and ongoing care plans for Dubai businesses. Enquire for pricing, scoped to your project on a free call.";
 
 export const metadata = {
   title: PRICING_TITLE,
@@ -25,13 +25,13 @@ export const metadata = {
     type: "website",
     url: "/pricing",
     siteName: "Beyond Hello",
-    title: `${PRICING_TITLE} · Beyond Hello`,
+    title: `${PRICING_TITLE} Â· Beyond Hello`,
     description: PRICING_DESCRIPTION,
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${PRICING_TITLE} · Beyond Hello`,
+    title: `${PRICING_TITLE} Â· Beyond Hello`,
     description: PRICING_DESCRIPTION,
   },
 };
@@ -89,14 +89,15 @@ export default function PricingPage() {
       <PageBanner
         eyebrow="For businesses"
         title="Packages"
-        subtitle="Website builds, booking systems and brand bundles for businesses, scoped to your project on a quick call. Pick a package, pay a deposit to lock your build slot, and the rest happens on the calendar."
+        subtitle="Website builds, booking systems and brand bundles for businesses, scoped to your project on a quick call. Enquire about a package and we'll confirm the exact price before anything is charged."
         image="/images/pricing-header-banner.jpg"
       />
 
       <p className="max-w-2xl text-sm leading-relaxed text-muted">
-        These numbers sit at the competitive, well-run end of the real 2026 Dubai market, not a
-        padded agency rate card. You're paying for the build itself: no unnecessary layers
-        between you and the people doing the work.
+        Every package below is priced at the competitive, well-run end of the real 2026 Dubai
+        market, not a padded agency rate card. Enquire and we'll confirm the exact price on a
+        quick call: you're paying for the build itself, no unnecessary layers between you and the
+        people doing the work.
       </p>
       <p className="mb-12 mt-2 max-w-2xl text-sm text-muted">
         Building a page for yourself as a professional, not a business?{" "}
@@ -112,8 +113,7 @@ export default function PricingPage() {
         ))}
       </div>
       <p className="mt-4 text-xs text-muted">
-        All prices in AED. The studio is based in Dubai and works with clients across the UAE
-        and worldwide.
+        The studio is based in Dubai and works with clients across the UAE and worldwide.
       </p>
       <a
         href="https://wa.me/971552537712"
@@ -121,7 +121,7 @@ export default function PricingPage() {
         rel="noreferrer"
         className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-paper/80 transition-colors hover:text-pink"
       >
-        Questions about a package? Message us on WhatsApp →
+        Questions about a package? Message us on WhatsApp â†’
       </a>
 
       <section className="relative mt-20 overflow-hidden rounded-xl border border-line p-10">
@@ -143,7 +143,7 @@ export default function PricingPage() {
             calendar.
           </p>
           <Link href="/personal-pages" className="btn-secondary mt-6 w-fit text-sm">
-            See Personal Pages →
+            See Personal Pages â†’
           </Link>
         </div>
       </section>
@@ -159,7 +159,7 @@ export default function PricingPage() {
         </p>
         <div className="mt-8 grid gap-5 sm:grid-cols-3">
           {BOOKING_SYSTEMS.map((pkg) => (
-            <BookingSystemCard key={pkg.id} pkg={pkg} />
+            <BookingSystemCard key={pkg.id} pkg={pkg} enquire />
           ))}
         </div>
         <p className="mt-4 max-w-lg text-xs text-muted">
@@ -167,7 +167,7 @@ export default function PricingPage() {
           account, and you own everything.
         </p>
         <Link href="/book?package=free-call" className="btn-primary mt-8">
-          Book a consultation →
+          Book a consultation â†’
         </Link>
       </section>
 
@@ -215,11 +215,11 @@ export default function PricingPage() {
 
         <div className="mt-10 grid gap-5 sm:grid-cols-3">
           {BRAND_PACKS.map((pkg) => (
-            <BookingSystemCard key={pkg.id} pkg={pkg} />
+            <BookingSystemCard key={pkg.id} pkg={pkg} enquire />
           ))}
         </div>
         <Link href="/book?package=free-call" className="btn-primary mt-8">
-          Book a consultation →
+          Book a consultation â†’
         </Link>
       </section>
 
@@ -245,23 +245,23 @@ export default function PricingPage() {
           </p>
           <ul className="mt-5 flex flex-col gap-2 text-sm text-paper/90">
             <li className="flex gap-2">
-              <span className="text-pink">✓</span>
+              <span className="text-pink">âœ“</span>
               <span>Step and repeat walls</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-pink">✓</span>
+              <span className="text-pink">âœ“</span>
               <span>Feather flags and banners</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-pink">✓</span>
+              <span className="text-pink">âœ“</span>
               <span>Branded giveaways and favours</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-pink">✓</span>
+              <span className="text-pink">âœ“</span>
               <span>Event cushions and soft furnishings</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-pink">✓</span>
+              <span className="text-pink">âœ“</span>
               <span>Custom fabrications: entrances, backdrops and stage sets</span>
             </li>
           </ul>
@@ -269,7 +269,7 @@ export default function PricingPage() {
             Price on request, scoped to your event.
           </p>
           <Link href="/book?package=free-call" className="btn-primary mt-6">
-            Book a consultation →
+            Book a consultation â†’
           </Link>
         </div>
       </section>
@@ -286,7 +286,7 @@ export default function PricingPage() {
             ))}
           </div>
           <Link href="/book" className="btn-primary mt-10">
-            Book your build →
+            Book your build â†’
           </Link>
         </div>
 
@@ -298,8 +298,8 @@ export default function PricingPage() {
             className="relative w-full rounded-xl border border-line object-cover shadow-2xl"
           />
           <p className="mt-5 text-xs leading-relaxed text-muted">
-            Every package is scoped before it's booked, so the number you see is the number you
-            pay, deposit included.
+            Every package is scoped on a call before anything is booked, so the price you're
+            quoted is the price you pay, deposit included.
           </p>
         </div>
       </section>
