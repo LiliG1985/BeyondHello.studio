@@ -15,15 +15,15 @@ const manrope = Manrope({
 
 const SITE_URL = "https://beyondhello.studio";
 const SITE_NAME = "Beyond Hello";
-const SITE_TITLE = "Beyond Hello · Websites built for what's next";
+const SITE_TITLE = "Beyond Hello Â· Websites built for what's next";
 const SITE_DESCRIPTION =
-  "Custom-built, launch-ready websites for founders and brands who want their first hello to land. Packages from AED 2,600, Dubai-based, clients worldwide.";
+  "Custom-built, launch-ready websites for founders and brands who want their first hello to land. Dubai-based, clients worldwide. Enquire for pricing.";
 
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: SITE_TITLE,
-    template: "%s · Beyond Hello",
+    template: "%s Â· Beyond Hello",
   },
   description: SITE_DESCRIPTION,
   keywords: [
@@ -32,7 +32,7 @@ export const metadata = {
     "custom website builder",
     "small business website",
     "e-commerce website Dubai",
-    "website packages from AED 2,600",
+    "website design packages Dubai",
     "Beyond Hello",
   ],
   applicationName: SITE_NAME,
