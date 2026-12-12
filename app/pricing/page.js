@@ -107,9 +107,9 @@ export default function PricingPage() {
         .
       </p>
 
-      <div className="grid gap-5 sm:grid-cols-3">
-        {PACKAGE_LIST.map((pkg) => (
-          <PricingCard key={pkg.id} pkg={pkg} />
+      <div className="grid gap-6 md:grid-cols-3">
+        {PACKAGE_LIST.map((pkg, i) => (
+          <PricingCard key={pkg.id} pkg={pkg} index={i} />
         ))}
       </div>
       <p className="mt-4 text-xs text-muted">
@@ -157,9 +157,9 @@ export default function PricingPage() {
           Let clients book online while you stay in control. A private dashboard for your diary,
           your clients and your forms, built around how your business actually works.
         </p>
-        <div className="mt-8 grid gap-5 sm:grid-cols-3">
-          {BOOKING_SYSTEMS.map((pkg) => (
-            <BookingSystemCard key={pkg.id} pkg={pkg} enquire />
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {BOOKING_SYSTEMS.map((pkg, i) => (
+            <BookingSystemCard key={pkg.id} pkg={pkg} index={i} />
           ))}
         </div>
         <p className="mt-4 max-w-lg text-xs text-muted">
@@ -180,9 +180,9 @@ export default function PricingPage() {
           Once a site is live, someone still has to keep it updated, backed up, and current.
           Add a Care plan whenever you want that handled, no long-term contract required.
         </p>
-        <div className="mt-8 grid gap-5 sm:grid-cols-3">
-          {MAINTENANCE_PLANS.map((plan) => (
-            <MaintenanceCard key={plan.id} plan={plan} />
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {MAINTENANCE_PLANS.map((plan, i) => (
+            <MaintenanceCard key={plan.id} plan={plan} index={i} />
           ))}
         </div>
       </section>
@@ -213,9 +213,9 @@ export default function PricingPage() {
           />
         </div>
 
-        <div className="mt-10 grid gap-5 sm:grid-cols-3">
-          {BRAND_PACKS.map((pkg) => (
-            <BookingSystemCard key={pkg.id} pkg={pkg} enquire />
+        <div className="mt-10 grid gap-6 md:grid-cols-3">
+          {BRAND_PACKS.map((pkg, i) => (
+            <BookingSystemCard key={pkg.id} pkg={pkg} index={i} />
           ))}
         </div>
         <Link href="/book?package=free-call" className="btn-primary mt-8">

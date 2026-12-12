@@ -44,9 +44,9 @@ export default function PersonalPagesPage() {
         tier is scoped on a quick call before anything is charged.
       </p>
 
-      <div className="grid gap-5 sm:grid-cols-3">
-        {PERSONAL_PAGES.map((pkg) => (
-          <BookingSystemCard key={pkg.id} pkg={pkg} enquire />
+      <div className="grid gap-6 md:grid-cols-3">
+        {PERSONAL_PAGES.map((pkg, i) => (
+          <BookingSystemCard key={pkg.id} pkg={pkg} index={i} />
         ))}
       </div>
 
