@@ -231,6 +231,7 @@ export default function HomePage() {
         </div>
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
           {PROJECTS.filter((project) => project.featured)
+            .sort((a, b) => (a.homeOrder ?? 99) - (b.homeOrder ?? 99))
             .slice(0, 3)
             .map((project) => (
               <WorkTile
